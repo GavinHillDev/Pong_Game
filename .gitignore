@@ -271,7 +271,10 @@ publish/
 # checkin your Azure Web App publish settings, but sensitive information contained
 # in these scripts will be unencrypted
 PublishScripts/
-
+.vscode/
+bin/
+.config/
+obj/
 # NuGet Packages
 *.nupkg
 # NuGet Symbol Packages
